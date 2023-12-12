@@ -1,11 +1,3 @@
-## **Important Instructions:**
-
-1. **Adhere to the schedule:** Following the timings will enhance the overall experience.
-2. **Avoid junk food during the journey.**
-3. **Follow the itinerary as closely as possible.**
-4. **Understand that accommodations might not be luxurious; refrain from complaints or criticism.**
-5. **Designate one leader for the trip, and everyone should adhere to their guidance.**
-6. **Do not extend invitations to additional participants for this trip. We can only accommodate 5 adults in the car with luggage.**
 
 
 ## Detailed Iternary
@@ -17,7 +9,7 @@
 | 2       | 5th January   | 10:00 PM | Depart from Salasar to Khatu Shyam Temple                   | 100 km                 | 2 hours          | -                                 |
 |         |               | 12:00 AM | Arrive at Khatu Shyam Temple                                | -                      | -                | -                                 |
 |         |               | 4:00 PM  | Depart from Khatu Shyam Temple to Pushkar                   | 200 km                 | 4 hours          | Hotel in Pushkar                  |
-|         |               | 8:00 PM  | Arrive in Pushkar, Overnight stay                            | -                      | -                | Hotel in Pushkar                  |
+|         |               | 8:00 PM  | Arrive in Pushkar, Overnight stay                            | -                      | -                | -                  |
 | 3       | 6th January   | -        | Full day in Pushkar                                         | -                      | -                | Hotel in Pushkar                  |
 | 4       | 7th January   | 8:00 AM  | Depart from Pushkar to Nathdwara                            | 230 km                 | 4-5 hours        | Hotel in Nathdwara                |
 |         |               | 1:00 PM  | Arrive in Nathdwara, Visit Shrinathji Temple                 | -                      | -                | -                                 |
@@ -56,3 +48,12 @@ Day 6 (9th January): Udaipur
 Day 7 (10th January): Jaipur
 Day 8 (11th January): Jaipur
 ```
+
+## **Important Instructions**
+
+1. **Adhere to the schedule:** Following the timings will enhance the overall experience.
+2. **Avoid junk food during the journey.**
+3. **Follow the itinerary as closely as possible.**
+4. **Understand that accommodations might not be luxurious; refrain from complaints or criticism.**
+5. **Designate one leader for the trip, and everyone should adhere to their guidance.**
+6. **Do not extend invitations to additional participants for this trip. We can only accommodate 5 adults in the car with luggage.**
