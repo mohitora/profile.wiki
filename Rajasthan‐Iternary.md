@@ -7,17 +7,24 @@
 |         |               | 1:00 PM  | Arrive in Salasar, Visit Salasar Balaji Temple              | 400 km                 | 8 hours          | Hotel in Salasar                  |
 | 2       | 5th January   | 10:00 AM | Depart from Salasar to Khatu Shyam Temple                   | 100 km                 | 2 hours          | -                                 |
 |         |               | 12:00 AM | Arrive at Khatu Shyam Temple                                | -                      | -                | -                                 |
-|         |               | 4:00 PM  | Depart from Khatu Shyam Temple to Pushkar                   | 200 km                 | 4 hours          | -                  |
+|         |               | 4:00 PM  | Depart from Khatu Shyam Temple to Pushkar                   | 200 km                 | 4 hours          | Hotel in Pushkar                  |
 |         |               | 8:00 PM  | Arrive in Pushkar, Overnight stay                            | -                      | -                | Hotel in Pushkar                  |
 | 3       | 6th January   | -        | Full day in Pushkar                                         | -                      | -                | Hotel in Pushkar                  |
 | 4       | 7th January   | 8:00 AM  | Depart from Pushkar to Nathdwara                            | 230 km                 | 4-5 hours        | Hotel in Nathdwara                |
 |         |               | 1:00 PM  | Arrive in Nathdwara, Visit Shrinathji Temple                 | -                      | -                | -                                 |
-| 5       | 8th January   | -        | Explore Nathdwara, Depart for Udaipur                        | 40 km                  | -                | Hotel in Udaipur                  |
+| 5       | 8th January   | 9:00 AM  | Explore Nathdwara, Depart for Udaipur                        | 40 km                  | -                | Hotel in Udaipur                  |
 |         |               | -        | Visit City Palace and Jag Mandir                             | -                      | -                | -                                 |
-| 6       | 9th January   | -        | Full day sightseeing in Udaipur                             | -                      | -                | Hotel in Udaipur                  |
+| 6       | 9th January   | -        | Full day sightseeing in Udaipur:                             | -                      | -                | Hotel in Udaipur                  |
+|         |               | -        | - City Palace                                              | -                      | -                | -                                 |
+|         |               | -        | - Jag Mandir                                              | -                      | -                | -                                 |
+|         |               | -        | - Saheliyon ki Bari                                       | -                      | -                | -                                 |
+|         |               | -        | - Fateh Sagar Lake                                        | -                      | -                | -                                 |
+|         |               | -        | - Sajjangarh Palace (Monsoon Palace)                       | -                      | -                | -                                 |
+|         |               | -        | - Shilpgram (Crafts Village)                              | -                      | -                | -                                 |
+|         |               | -        | Evening: Explore local shopping markets                    | -                      | -                | -                                 |
 | 7       | 10th January  | Morning  | Depart from Udaipur to Jaipur                               | 400 km                 | -                | Hotel in Jaipur                   |
 |         |               | Afternoon| Arrive in Jaipur, Visit Hawa Mahal and City Palace            | -                      | -                | -                                 |
-| 8       | 11th January  | Morning  | Explore Amer Fort                                           | -                      | -                | -                                 |
+| 8       | 11th January  | Morning  | Explore Amer Fort                                           | -                      | -                | Hotel in Jaipur                   |
 |         |               | Afternoon| Visit Jantar Mantar and Albert Hall Museum                   | -                      | -                | Hotel in Jaipur                   |
 |         |               | Evening  | Free time for shopping in Jaipur                             | -                      | -                | -                                 |
 | 9       | 12th January  | 8:00 AM  | Depart from Jaipur to Panchkula                              | 471 km                 | 8 hours          | -                                 |
